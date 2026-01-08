@@ -1,0 +1,60 @@
+# =========================
+# Yocto / BitBake
+# =========================
+
+# Build directories
+build*/
+tmp/
+cache/
+sstate-cache/
+downloads/
+
+# BitBake files
+*.bbappend~
+*.bb~
+*.log
+*.run
+*.pid
+*.lock
+
+# SDK / toolchains
+tmp-glibc/
+tmp-eglibc/
+sdk/
+environment-setup-*
+
+# QEMU
+qemu*.pid
+qemu*.sock
+
+# =========================
+# IDEs / Editors
+# =========================
+
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# =========================
+# OS / Filesystems
+# =========================
+
+.DS_Store
+Thumbs.db
+
+# =========================
+# Python
+# =========================
+
+__pycache__/
+*.pyc
+
+# =========================
+# Yocto local config (optional)
+# =========================
+
+# Uncomment if you do NOT want to commit these
+# build*/conf/local.conf
+# build*/conf/bblayers.conf
