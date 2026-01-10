@@ -1,0 +1,3 @@
+MACHINE = "qemuarm64"
+DISTRO ?= "poky"
+

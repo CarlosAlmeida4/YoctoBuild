@@ -1,0 +1,21 @@
+# Common local.conf settings (tracked)
+
+CONF_VERSION = "2"
+
+# Performance
+BB_NUMBER_THREADS ?= "8"
+PARALLEL_MAKE ?= "-j8"
+
+# Disk space
+INHERIT += "rm_work"
+
+# Downloads & sstate (can be shared via symlinks later)
+DL_DIR ?= "${TOPDIR}/../downloads"
+SSTATE_DIR ?= "${TOPDIR}/../sstate-cache"
+
+# Package format
+PACKAGE_CLASSES ?= "package_rpm"
+
+
+# Debugging
+EXTRA_IMAGE_FEATURES ?= "debug-tweaks"
