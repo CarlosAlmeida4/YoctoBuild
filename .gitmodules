@@ -7,3 +7,6 @@
 [submodule "poky"]
 	path = poky
 	url = https://git.yoctoproject.org/poky
+[submodule "meta-qt6"]
+	path = meta-qt6
+	url = https://code.qt.io/yocto/meta-qt6.git
