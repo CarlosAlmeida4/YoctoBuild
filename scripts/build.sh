@@ -7,14 +7,20 @@ git submodule update
 case "$1" in
 	rpi)
 		echo "Building for Raspberry Pi"
-		source poky/oe-init-build-env build-rpi
+		echo "Setup Recipes"
 		scripts/setup-build.sh build-rpi rpi
+		echo "Setup Build Environment"
+		source poky/oe-init-build-env build-rpi
+		echo "###################  Build  ###################"
 		bitbake core-image-base
 		;;
 	qemu)
 		echo "Building for Qemu"
-		source poky/oe-init-build-env build-qemu
+		echo "Setup Recipes"
 		scripts/setup-build.sh build-qemu qemu
+		echo "Setup Build Environment"
+		source poky/oe-init-build-env build-qemu
+		echo "###################  Build  ###################"
 		bitbake core-image-minimal
 		;;
 	*)

@@ -7,3 +7,15 @@ GPU_MEM = "128"
 LICENSE_FLAGS_ACCEPTED += "synaptics-killswitch"
 IMAGE_FSTYPES += "rpi-sdimg"
 BOOT_SPACE = "262144"
+
+MACHINE_FEATURES:append = " vc4graphics"
+
+
+IMAGE_INSTALL:append = " \
+  qtbase \
+  qtbase-plugins \
+  qtdeclarative \
+  qtwayland \
+  qtmultimedia \
+"
+

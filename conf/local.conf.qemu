@@ -1,3 +1,10 @@
 MACHINE = "qemuarm64"
 DISTRO ?= "poky"
 
+IMAGE_INSTALL:append = " \
+  qtbase \
+  qtbase-plugins \
+  qtdeclarative \
+  qtwayland \
+  qtmultimedia \
+"
